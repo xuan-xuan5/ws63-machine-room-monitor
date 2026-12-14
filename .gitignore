@@ -1,0 +1,11 @@
+*.o
+*.a
+*.elf
+*.bin
+*.lst
+*.map
+output/
+build/
+.vscode/
+.idea/
+*.log
